@@ -26,9 +26,14 @@ loop=202_sound\cploop.wav
 attack=202_sound\cpstart.wav
 
 [airspring]
+leftrelease=00_sound\springl.wav
+rightrelease=00_sound\springr.wav
+leftapply=00_sound\springl.wav
+rightapply=00_sound\springr.wav
 
 [horn]
 primary=00_sound\klaxon0.wav
+secondary=00_sound\bell.wav
 
 [door]
 #openleft=202_sound\dooropnl.wav
@@ -39,7 +44,8 @@ primary=00_sound\klaxon0.wav
 [brake handle]
 max=00_sound\brmax.wav
 apply=00_sound\brup.wav
-applyfast=00_sound\brup.wav
+applyfast=00_sound\null.wav
+releasefast=00_sound\brake.wav
 min=00_sound\brrel.wav
 
 [reverser]
@@ -59,8 +65,8 @@ max=00_sound\mcfull.wav
 151=202_sound\dooropnr.wav
 152=202_sound\doorclsl.wav
 153=202_sound\doorclsr.wav
-154=202_sound\leave.wav
-155=202_sound\leave.wav
+154=202_sound\pl.wav
+155=202_sound\pl.wav
 
 [others]
 noise=202_sound\loop.wav

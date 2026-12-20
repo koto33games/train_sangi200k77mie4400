@@ -8,6 +8,9 @@ brakenotchcount=8
 powernotchcount=3
 atscancelnotch=1
 motorbrakenotch=10
+reversertext=後,断,前
+braketext=ー弛ー,･直１･,･直２･,･直３･,･直４･,･直５･,･直６･,･直７･,-直非-,-非常-
+powertext=断,１,２,３
 
 [maincircuit]
 regenerationlimit=999

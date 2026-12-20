@@ -6,8 +6,8 @@ left=1
 top=1
 right=1023
 bottom=1023
-center=529,450
-origin=529,276
+center=512,448
+origin=520,275
 perspective=2
 
 [pilotlamp]
@@ -39,7 +39,7 @@ initialangle=-123
 lastangle=121
 minimum=0
 maximum=75
-tilt = 38, 0
+tilt=38,0
 naturalfreq=5
 dampingratio=0.8
 
@@ -64,7 +64,7 @@ initialangle=-134
 lastangle=0
 minimum=0
 maximum=620
-tilt = 38, 0
+tilt=38,0
 naturalfreq=0
 
 [needle]
@@ -80,7 +80,31 @@ initialangle=-134
 lastangle=0
 minimum=0
 maximum=620
-tilt = 38, 0
+tilt=38,0
+naturalfreq=0
+
+[pilotlamp]
+subject=true
+location=745,687
+daytimeimage=202_panel\prson2.bmp
+nighttimeimage=202_panel\prson2_n.bmp
+transparentcolor=0000ff
+layer=10
+
+[needle]
+subject=bp
+location=806,743
+daytimeimage=00_panel\prs_up.bmp
+nighttimeimage=00_panel\prs_up_n.bmp
+transparentcolor=ffffff
+origin=32,164
+layer=9
+radius=39
+initialangle=-139
+lastangle=0
+minimum=0
+maximum=590
+tilt=38,0
 naturalfreq=0
 
 [pilotlamp]

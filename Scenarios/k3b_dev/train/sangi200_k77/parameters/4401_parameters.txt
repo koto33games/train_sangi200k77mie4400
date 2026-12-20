@@ -9,7 +9,10 @@ powernotchcount=3
 holdingspeednotchcount=3
 atscancelnotch=1
 motorbrakenotch=4
-braketext=緩メ,重ﾅﾘ,常用,非常
+reversertext=後,断,前
+braketext=緩め,重なり,常用,非常
+powertext=断,P1,P2,P3
+holdingspeedtext=断,H1,H2,H3
 
 [maincircuit]
 regenerationlimit=999
@@ -59,7 +62,7 @@ capacity=65
 bodyweight=50
 
 [door]
-closetime=5.972
+closetime=7.472
 
 [viewpoint]
 X=-0.5325
