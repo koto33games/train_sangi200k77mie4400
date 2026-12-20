@@ -26,9 +26,12 @@ emergency=00_sound\emrbrake.wav
 [airspring]
 leftrelease=00_sound\springl.wav
 rightrelease=00_sound\springr.wav
+leftapply=00_sound\springl.wav
+rightapply=00_sound\springr.wav
 
 [horn]
 primary=00_sound\klaxon0.wav
+secondary=00_sound\bell.wav
 
 [door]
 #openleft=277_sound\dooropnl.wav
@@ -39,7 +42,8 @@ primary=00_sound\klaxon0.wav
 [brake handle]
 max=00_sound\brmax.wav
 apply=00_sound\brup.wav
-applyfast=00_sound\brup.wav
+applyfast=00_sound\null.wav
+releasefast=00_sound\brake.wav
 min=00_sound\brrel.wav
 
 [reverser]
@@ -59,8 +63,8 @@ max=00_sound\mcfull.wav
 151=277_sound\dooropnr.wav
 152=277_sound\doorclsl.wav
 153=277_sound\doorclsr.wav
-154=277_sound\leave.wav
-155=277_sound\leave.wav
+154=277_sound\pl.wav
+155=277_sound\pl.wav
 
 [others]
 noise=277_sound\loop.wav
